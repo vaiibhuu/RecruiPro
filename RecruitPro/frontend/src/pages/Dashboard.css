@@ -1,0 +1,73 @@
+.dashboard {
+  padding: 40px;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+/* Home Button */
+.homeBtn {
+  margin-bottom: 20px;
+  padding: 8px 14px;
+  border: none;
+  background: #0a66c2;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.homeBtn:hover {
+  background: #084a94;
+}
+
+/* Welcome Card */
+.welcomeCard {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+/* Content */
+.dashboardContent {
+  display: flex;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+/* Buttons */
+.actionBtn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #0a66c2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.actionBtn.secondary {
+  background: #e5e7eb;
+  color: #333;
+}
+
+.actionBtn:hover {
+  opacity: 0.9;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  margin-top: 50px;
+}

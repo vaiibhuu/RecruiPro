@@ -1,0 +1,104 @@
+.nav {
+  display: flex;
+  align-items: center;
+  padding: 12px 0px;
+  background-color: #ffffff;   /* white navbar */
+  border-bottom: 1px solid #e5e7eb; /* light gray border */
+  font-family: 'Poppins',sans-serif;
+}
+
+/* LOGO */
+.logoImg {
+  height: 40px;
+  background-color: white;
+  padding: 4px;
+  border-radius: 5px;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  margin-right: 30px;
+}
+
+.logoText {
+  font-size: 16px;
+  font-weight: 700;   /* bold */
+  color: #0a66c2;
+  margin: 0; 
+  line-height: 1;
+}         
+/* LINKS */
+.links {
+  display: flex;
+  gap: 25px;
+  flex: 1;
+}
+
+.links a {
+  color: #333;              
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.links a:hover {
+  color: #0a66c2;         
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  align-items: center;
+}
+
+.login {
+  margin-right: 10px;
+  padding: 8px 16px;
+  background-color: transparent;
+  border: 1px solid #0a66c2;
+  color: #0a66c2;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login:hover {
+  background-color: #f0f7ff;
+}
+
+.register {
+  padding: 8px 16px;
+  background-color: #0a66c2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.register:hover {
+  background-color: #084a94;
+}
+
+.logoutBtn {
+  padding: 8px 16px;
+  background-color: transparent;
+  color: #0a66c2;
+  border: 1px solid #0a66c2;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.logoutBtn:hover {
+  background-color: #0a66c2;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* Click effect */
+.logoutBtn:active {
+  transform: scale(0.96);
+}
