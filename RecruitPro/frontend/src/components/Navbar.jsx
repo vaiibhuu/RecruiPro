@@ -1,6 +1,7 @@
 import logo from "../assets/logo1.png";
 import "./Navbar.css";
-import { useNavigate } from "react-router-dom";
+
+import { useNavigate, Link } from "react-router-dom";
 
 function Navbar({ openLogin, openRegister }) {
   const navigate = useNavigate();
@@ -23,11 +24,11 @@ function Navbar({ openLogin, openRegister }) {
 
       {/* LINKS */}
       <div className="links">
-        <a href="#">Home</a>
-        <a href="#">Jobs</a>
-        <a href="#">Companies</a>
-        <a href="#">About</a>
-      </div>
+  <Link to="/">Home</Link>
+  <Link to="/jobs">Jobs</Link>
+  <Link to="/companies">Companies</Link>
+  <Link to="/about">About</Link>
+</div>
 
       {/* BUTTONS */}
       <div className="buttons">
